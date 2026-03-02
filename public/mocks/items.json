@@ -1,0 +1,271 @@
+{
+  "items": [
+    {
+      "id": "mercadona_ourense_centro_ham_hacendado",
+      "variantId": "ham_mercadona_mb",
+      "productId": "ham",
+      "storeLocationId": "mercadona_ourense_centro",
+      "chainId": "mercadona",
+      "brandName": "Hacendado",
+      "displayName": {
+        "es": "Jamón York Hacendado",
+        "pt": "Presunto Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.15,
+      "pricePerUnit": 10.75,
+      "pricePerUnitLabel": "€/kg",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "mercadona_ourense_ponte_ham_hacendado",
+      "variantId": "ham_mercadona_mb",
+      "productId": "ham",
+      "storeLocationId": "mercadona_ourense_ponte",
+      "chainId": "mercadona",
+      "brandName": "Hacendado",
+      "displayName": {
+        "es": "Jamón York Hacendado",
+        "pt": "Presunto Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.19,
+      "pricePerUnit": 10.95,
+      "pricePerUnitLabel": "€/kg",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true,
+      "isPromo": true,
+      "promoPrice": 1.99,
+      "promoEndDate": "2024-12-31"
+    },
+    {
+      "id": "lidl_ponxos_ham_argal",
+      "variantId": "ham_lidl_mb",
+      "productId": "ham",
+      "storeLocationId": "lidl_ponxos",
+      "chainId": "lidl",
+      "brandName": "Argal",
+      "displayName": {
+        "es": "Jamón York Argal",
+        "pt": "Presunto Argal"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 1.99,
+      "pricePerUnit": 9.95,
+      "pricePerUnitLabel": "€/kg",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "lidl_vigo_quintela_ham_argal",
+      "variantId": "ham_lidl_mb",
+      "productId": "ham",
+      "storeLocationId": "lidl_vigo_quintela",
+      "chainId": "lidl",
+      "brandName": "Argal",
+      "displayName": {
+        "es": "Jamón York Argal",
+        "pt": "Presunto Argal"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.05,
+      "pricePerUnit": 10.25,
+      "pricePerUnitLabel": "€/kg",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "gadis_hospital_ham_gadis",
+      "variantId": "ham_gadis_mb",
+      "productId": "ham",
+      "storeLocationId": "gadis_hospital",
+      "chainId": "gadis",
+      "brandName": "Gadis",
+      "displayName": {
+        "es": "Jamón York Gadis",
+        "pt": "Presunto Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.35,
+      "pricePerUnit": 11.75,
+      "pricePerUnitLabel": "€/kg",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "gadis_centro_ham_gadis",
+      "variantId": "ham_gadis_mb",
+      "productId": "ham",
+      "storeLocationId": "gadis_centro",
+      "chainId": "gadis",
+      "brandName": "Gadis",
+      "displayName": {
+        "es": "Jamón York Gadis",
+        "pt": "Presunto Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.29,
+      "pricePerUnit": 11.45,
+      "pricePerUnitLabel": "€/kg",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "eroski_ourense_ham_eroski",
+      "variantId": "ham_eroski_mb",
+      "productId": "ham",
+      "storeLocationId": "eroski_ourense",
+      "chainId": "eroski",
+      "brandName": "Eroski Basic",
+      "displayName": {
+        "es": "Jamón York Eroski Basic",
+        "pt": "Presunto Eroski Basic"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.45,
+      "pricePerUnit": 12.25,
+      "pricePerUnitLabel": "€/kg",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "dia_poblado_ham_dia",
+      "variantId": "ham_dia_mb",
+      "productId": "ham",
+      "storeLocationId": "dia_poblado",
+      "chainId": "dia",
+      "brandName": "DIA",
+      "displayName": {
+        "es": "Jamón York DIA",
+        "pt": "Presunto DIA"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 1.89,
+      "pricePerUnit": 9.45,
+      "pricePerUnitLabel": "€/kg",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "mercadona_ourense_centro_milk_hacendado",
+      "variantId": "milk_mercadona_mb",
+      "productId": "milk",
+      "storeLocationId": "mercadona_ourense_centro",
+      "chainId": "mercadona",
+      "brandName": "Hacendado",
+      "displayName": {
+        "es": "Leche Entera Hacendado",
+        "pt": "Leite Integral Hacendado"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.95,
+      "pricePerUnit": 0.95,
+      "pricePerUnitLabel": "€/L",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "lidl_ponxos_milk_milbona",
+      "variantId": "milk_lidl_mb",
+      "productId": "milk",
+      "storeLocationId": "lidl_ponxos",
+      "chainId": "lidl",
+      "brandName": "Milbona",
+      "displayName": {
+        "es": "Leche Entera Milbona",
+        "pt": "Leite Integral Milbona"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.85,
+      "pricePerUnit": 0.85,
+      "pricePerUnitLabel": "€/L",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "lidl_vigo_quintela_milk_milbona",
+      "variantId": "milk_lidl_mb",
+      "productId": "milk",
+      "storeLocationId": "lidl_vigo_quintela",
+      "chainId": "lidl",
+      "brandName": "Milbona",
+      "displayName": {
+        "es": "Leche Entera Milbona",
+        "pt": "Leite Integral Milbona"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.89,
+      "pricePerUnit": 0.89,
+      "pricePerUnitLabel": "€/L",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": false
+    },
+    {
+      "id": "gadis_hospital_milk_gadis",
+      "variantId": "milk_gadis_mb",
+      "productId": "milk",
+      "storeLocationId": "gadis_hospital",
+      "chainId": "gadis",
+      "brandName": "Gadis",
+      "displayName": {
+        "es": "Leche Entera Gadis",
+        "pt": "Leite Integral Gadis"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.99,
+      "pricePerUnit": 0.99,
+      "pricePerUnitLabel": "€/L",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true
+    },
+    {
+      "id": "dia_poblado_milk_dia",
+      "variantId": "milk_dia_mb",
+      "productId": "milk",
+      "storeLocationId": "dia_poblado",
+      "chainId": "dia",
+      "brandName": "DIA",
+      "displayName": {
+        "es": "Leche Entera DIA",
+        "pt": "Leite Integral DIA"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.79,
+      "pricePerUnit": 0.79,
+      "pricePerUnitLabel": "€/L",
+      "lastUpdated": "2024-12-25",
+      "isStoreBrand": true,
+      "inStock": true,
+      "isPromo": true,
+      "promoPrice": 0.69,
+      "promoEndDate": "2024-12-28"
+    }
+  ]
+}
+

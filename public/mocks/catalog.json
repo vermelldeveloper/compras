@@ -1,0 +1,518 @@
+{
+  "categories": [
+    {
+      "id": "meat_dairy",
+      "translationKey": "categories.meat_dairy",
+      "iconEmoji": "🥩",
+      "imageUrl": "/images/categories/meat.jpg"
+    },
+    {
+      "id": "bakery",
+      "translationKey": "categories.bakery",
+      "iconEmoji": "🍞",
+      "imageUrl": "/images/categories/bakery.jpg"
+    },
+    {
+      "id": "grains",
+      "translationKey": "categories.grains",
+      "iconEmoji": "🌾",
+      "imageUrl": "/images/categories/grains.jpg"
+    },
+    {
+      "id": "baby",
+      "translationKey": "categories.baby",
+      "iconEmoji": "👶",
+      "imageUrl": "/images/categories/baby.jpg"
+    },
+    {
+      "id": "beverages",
+      "translationKey": "categories.beverages",
+      "iconEmoji": "🥤",
+      "imageUrl": "/images/categories/beverages.jpg"
+    },
+    {
+      "id": "snacks",
+      "translationKey": "categories.snacks",
+      "iconEmoji": "🍪",
+      "imageUrl": "/images/categories/snacks.jpg"
+    },
+    {
+      "id": "fruits_vegetables",
+      "translationKey": "categories.fruits_vegetables",
+      "iconEmoji": "🍎",
+      "imageUrl": "/images/categories/fruits.jpg"
+    },
+    {
+      "id": "frozen",
+      "translationKey": "categories.frozen",
+      "iconEmoji": "🧊",
+      "imageUrl": "/images/categories/frozen.jpg"
+    },
+    {
+      "id": "cleaning",
+      "translationKey": "categories.cleaning",
+      "iconEmoji": "🧹",
+      "imageUrl": "/images/categories/cleaning.jpg"
+    },
+    {
+      "id": "personal_care",
+      "translationKey": "categories.personal_care",
+      "iconEmoji": "🧴",
+      "imageUrl": "/images/categories/personal_care.jpg"
+    },
+    {
+      "id": "canned",
+      "translationKey": "categories.canned",
+      "iconEmoji": "🥫",
+      "imageUrl": "/images/categories/canned.jpg"
+    },
+    {
+      "id": "condiments",
+      "translationKey": "categories.condiments",
+      "iconEmoji": "🧂",
+      "imageUrl": "/images/categories/condiments.jpg"
+    }
+  ],
+  "products": [
+    {
+      "id": "chicken",
+      "translationKey": "products.chicken",
+      "categoryId": "meat_dairy",
+      "defaultUnit": "kg",
+      "synonyms": {
+        "es": ["pollo entero", "pollo fresco", "ave", "gallina"],
+        "pt": ["frango inteiro", "frango fresco", "ave", "galinha"]
+      },
+      "variants": []
+    },
+    {
+      "id": "ham",
+      "translationKey": "products.ham",
+      "categoryId": "meat_dairy",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["jamón york", "fiambre", "jamón cocido"],
+        "pt": ["presunto", "fiambre", "presunto cozido"]
+      },
+      "variants": []
+    },
+    {
+      "id": "milk",
+      "translationKey": "products.milk",
+      "categoryId": "meat_dairy",
+      "defaultUnit": "l",
+      "synonyms": {
+        "es": ["leche entera", "leche fresca", "leche"],
+        "pt": ["leite integral", "leite fresco", "leite"]
+      },
+      "variants": []
+    },
+    {
+      "id": "cheese",
+      "translationKey": "products.cheese",
+      "categoryId": "meat_dairy",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["queso tierno", "queso fresco", "queso"],
+        "pt": ["queijo fresco", "queijo", "queijo mole"]
+      },
+      "variants": []
+    },
+    {
+      "id": "yogurt",
+      "translationKey": "products.yogurt",
+      "categoryId": "meat_dairy",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["yogur natural", "yogures", "yoghurt"],
+        "pt": ["iogurte natural", "iogurtes", "iogurte"]
+      },
+      "variants": []
+    },
+    {
+      "id": "eggs",
+      "translationKey": "products.eggs",
+      "categoryId": "meat_dairy",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["huevos frescos", "docena huevos", "huevos"],
+        "pt": ["ovos frescos", "dúzia de ovos", "ovos"]
+      },
+      "variants": []
+    },
+    {
+      "id": "bread",
+      "translationKey": "products.bread",
+      "categoryId": "bakery",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["pan blanco", "barra de pan", "pan fresco", "pan"],
+        "pt": ["pão branco", "pão fresco", "pão"]
+      },
+      "variants": []
+    },
+    {
+      "id": "croissant",
+      "translationKey": "products.croissant",
+      "categoryId": "bakery",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["croissants", "cruasán", "cruasanes"],
+        "pt": ["croissants", "croassã", "croassãs"]
+      },
+      "variants": []
+    },
+    {
+      "id": "cookies",
+      "translationKey": "products.cookies",
+      "categoryId": "snacks",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["galletas maría", "galletas", "galletas digestive"],
+        "pt": ["biscoitos maria", "bolachas", "biscoitos digestivos"]
+      },
+      "variants": []
+    },
+    {
+      "id": "chips",
+      "translationKey": "products.chips",
+      "categoryId": "snacks",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["patatas fritas", "chips", "papas fritas"],
+        "pt": ["batatas fritas", "chips"]
+      },
+      "variants": []
+    },
+    {
+      "id": "chocolate",
+      "translationKey": "products.chocolate",
+      "categoryId": "snacks",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["chocolate con leche", "tableta chocolate", "chocolate"],
+        "pt": ["chocolate ao leite", "tablete chocolate", "chocolate"]
+      },
+      "variants": []
+    },
+    {
+      "id": "rice",
+      "translationKey": "products.rice",
+      "categoryId": "grains",
+      "defaultUnit": "kg",
+      "synonyms": {
+        "es": ["arroz blanco", "arroz largo", "arroz"],
+        "pt": ["arroz branco", "arroz longo", "arroz"]
+      },
+      "variants": []
+    },
+    {
+      "id": "pasta",
+      "translationKey": "products.pasta",
+      "categoryId": "grains",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["espagueti", "macarrones", "fideos", "pasta"],
+        "pt": ["espaguete", "macarrão", "massa", "pasta"]
+      },
+      "variants": []
+    },
+    {
+      "id": "flour",
+      "translationKey": "products.flour",
+      "categoryId": "grains",
+      "defaultUnit": "kg",
+      "synonyms": {
+        "es": ["harina de trigo", "harina blanca", "harina"],
+        "pt": ["farinha de trigo", "farinha branca", "farinha"]
+      },
+      "variants": []
+    },
+    {
+      "id": "yuca",
+      "translationKey": "products.yuca",
+      "categoryId": "grains",
+      "defaultUnit": "kg",
+      "synonyms": {
+        "es": ["mandioca", "casava", "yuca"],
+        "pt": ["mandioca", "aipim", "macaxeira"]
+      },
+      "variants": []
+    },
+    {
+      "id": "juice",
+      "translationKey": "products.juice",
+      "categoryId": "beverages",
+      "defaultUnit": "l",
+      "synonyms": {
+        "es": ["zumo naranja", "jugo", "zumo"],
+        "pt": ["suco laranja", "suco", "sumo"]
+      },
+      "variants": []
+    },
+    {
+      "id": "water",
+      "translationKey": "products.water",
+      "categoryId": "beverages",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["agua mineral", "agua embotellada", "agua"],
+        "pt": ["água mineral", "água engarrafada", "água"]
+      },
+      "variants": []
+    },
+    {
+      "id": "coffee",
+      "translationKey": "products.coffee",
+      "categoryId": "beverages",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["café molido", "café natural", "café"],
+        "pt": ["café moído", "café natural", "café"]
+      },
+      "variants": []
+    },
+    {
+      "id": "soda",
+      "translationKey": "products.soda",
+      "categoryId": "beverages",
+      "defaultUnit": "l",
+      "synonyms": {
+        "es": ["coca cola", "refresco", "gaseosa", "bebida"],
+        "pt": ["coca cola", "refrigerante", "bebida"]
+      },
+      "variants": []
+    },
+    {
+      "id": "baby_food",
+      "translationKey": "products.baby_food",
+      "categoryId": "baby",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["papilla", "potito", "compota infantil"],
+        "pt": ["papinha", "comida de bebê", "papa"]
+      },
+      "variants": []
+    },
+    {
+      "id": "diapers",
+      "translationKey": "products.diapers",
+      "categoryId": "baby",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["pañales", "pañal"],
+        "pt": ["fraldas", "fralda"]
+      },
+      "variants": []
+    },
+    {
+      "id": "apple",
+      "translationKey": "products.apple",
+      "categoryId": "fruits_vegetables",
+      "defaultUnit": "kg",
+      "synonyms": {
+        "es": ["manzana", "manzanas"],
+        "pt": ["maçã", "maçãs"]
+      },
+      "variants": []
+    },
+    {
+      "id": "banana",
+      "translationKey": "products.banana",
+      "categoryId": "fruits_vegetables",
+      "defaultUnit": "kg",
+      "synonyms": {
+        "es": ["plátano", "banano", "banana"],
+        "pt": ["banana", "bananas"]
+      },
+      "variants": []
+    },
+    {
+      "id": "tomato",
+      "translationKey": "products.tomato",
+      "categoryId": "fruits_vegetables",
+      "defaultUnit": "kg",
+      "synonyms": {
+        "es": ["tomate", "tomates"],
+        "pt": ["tomate", "tomates"]
+      },
+      "variants": []
+    },
+    {
+      "id": "lettuce",
+      "translationKey": "products.lettuce",
+      "categoryId": "fruits_vegetables",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["lechuga", "ensalada"],
+        "pt": ["alface", "salada"]
+      },
+      "variants": []
+    },
+    {
+      "id": "pizza",
+      "translationKey": "products.pizza",
+      "categoryId": "frozen",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["pizza congelada", "pizza"],
+        "pt": ["pizza congelada", "pizza"]
+      },
+      "variants": []
+    },
+    {
+      "id": "ice_cream",
+      "translationKey": "products.ice_cream",
+      "categoryId": "frozen",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["helado", "tarrina helado"],
+        "pt": ["sorvete", "gelado"]
+      },
+      "variants": []
+    },
+    {
+      "id": "frozen_vegetables",
+      "translationKey": "products.frozen_vegetables",
+      "categoryId": "frozen",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["verduras congeladas", "vegetales congelados"],
+        "pt": ["vegetais congelados", "legumes congelados"]
+      },
+      "variants": []
+    },
+    {
+      "id": "detergent",
+      "translationKey": "products.detergent",
+      "categoryId": "cleaning",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["detergente", "jabón lavadora"],
+        "pt": ["detergente", "sabão máquina"]
+      },
+      "variants": []
+    },
+    {
+      "id": "dish_soap",
+      "translationKey": "products.dish_soap",
+      "categoryId": "cleaning",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["lavavajillas", "jabón platos", "fairy"],
+        "pt": ["detergente louça", "sabão pratos"]
+      },
+      "variants": []
+    },
+    {
+      "id": "toilet_paper",
+      "translationKey": "products.toilet_paper",
+      "categoryId": "cleaning",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["papel higiénico", "papel wc"],
+        "pt": ["papel higiênico", "papel wc"]
+      },
+      "variants": []
+    },
+    {
+      "id": "shampoo",
+      "translationKey": "products.shampoo",
+      "categoryId": "personal_care",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["champú", "shampoo"],
+        "pt": ["xampu", "shampoo", "champô"]
+      },
+      "variants": []
+    },
+    {
+      "id": "toothpaste",
+      "translationKey": "products.toothpaste",
+      "categoryId": "personal_care",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["pasta de dientes", "dentífrico"],
+        "pt": ["pasta de dentes", "dentífrico"]
+      },
+      "variants": []
+    },
+    {
+      "id": "deodorant",
+      "translationKey": "products.deodorant",
+      "categoryId": "personal_care",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["desodorante"],
+        "pt": ["desodorante"]
+      },
+      "variants": []
+    },
+    {
+      "id": "tuna",
+      "translationKey": "products.tuna",
+      "categoryId": "canned",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["atún", "lata atún"],
+        "pt": ["atum", "lata atum"]
+      },
+      "variants": []
+    },
+    {
+      "id": "tomato_sauce",
+      "translationKey": "products.tomato_sauce",
+      "categoryId": "canned",
+      "defaultUnit": "unit",
+      "synonyms": {
+        "es": ["tomate frito", "salsa tomate"],
+        "pt": ["molho tomate", "tomate frito"]
+      },
+      "variants": []
+    },
+    {
+      "id": "chickpeas",
+      "translationKey": "products.chickpeas",
+      "categoryId": "canned",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["garbanzos", "lata garbanzos"],
+        "pt": ["grão de bico", "lata grão"]
+      },
+      "variants": []
+    },
+    {
+      "id": "olive_oil",
+      "translationKey": "products.olive_oil",
+      "categoryId": "condiments",
+      "defaultUnit": "l",
+      "synonyms": {
+        "es": ["aceite de oliva", "aceite oliva virgen"],
+        "pt": ["azeite", "azeite virgem"]
+      },
+      "variants": []
+    },
+    {
+      "id": "salt",
+      "translationKey": "products.salt",
+      "categoryId": "condiments",
+      "defaultUnit": "pack",
+      "synonyms": {
+        "es": ["sal", "sal de mesa"],
+        "pt": ["sal", "sal de mesa"]
+      },
+      "variants": []
+    },
+    {
+      "id": "sugar",
+      "translationKey": "products.sugar",
+      "categoryId": "condiments",
+      "defaultUnit": "kg",
+      "synonyms": {
+        "es": ["azúcar", "azúcar blanca"],
+        "pt": ["açúcar", "açúcar branco"]
+      },
+      "variants": []
+    }
+  ]
+}

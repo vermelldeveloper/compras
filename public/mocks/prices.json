@@ -1,0 +1,1579 @@
+{
+  "prices": [
+    {
+      "variantId": "ham_mercadona_mb",
+      "productId": "ham",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Jamón York Hacendado",
+        "pt": "Presunto Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.15,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "ham_mercadona_campofrío",
+      "productId": "ham",
+      "storeId": "mercadona",
+      "brandName": "Campofrío",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Jamón York Campofrío",
+        "pt": "Presunto Campofrío"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 3.85,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "ham_lidl_mb",
+      "productId": "ham",
+      "storeId": "lidl",
+      "brandName": "Argal",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Jamón York Argal",
+        "pt": "Presunto Argal"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 1.99,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "ham_lidl_oscar",
+      "productId": "ham",
+      "storeId": "lidl",
+      "brandName": "Oscar Mayer",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Jamón York Oscar Mayer",
+        "pt": "Presunto Oscar Mayer"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 4.29,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "ham_gadis_mb",
+      "productId": "ham",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Jamón York Gadis",
+        "pt": "Presunto Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.29,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "ham_eroski_mb",
+      "productId": "ham",
+      "storeId": "eroski",
+      "brandName": "Eroski Basic",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Jamón York Eroski Basic",
+        "pt": "Presunto Eroski Basic"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.05,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "ham_carrefour_mb",
+      "productId": "ham",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Jamón York Carrefour",
+        "pt": "Presunto Carrefour"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 2.19,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "ham_alcampo_mb",
+      "productId": "ham",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Jamón York Auchan",
+        "pt": "Presunto Auchan"
+      },
+      "unit": "pack",
+      "unitSize": "200g",
+      "price": 1.95,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "milk_mercadona_mb",
+      "productId": "milk",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Leche Entera Hacendado",
+        "pt": "Leite Integral Hacendado"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.85,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "milk_mercadona_puleva",
+      "productId": "milk",
+      "storeId": "mercadona",
+      "brandName": "Puleva",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Leche Entera Puleva",
+        "pt": "Leite Integral Puleva"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 1.25,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "milk_lidl_mb",
+      "productId": "milk",
+      "storeId": "lidl",
+      "brandName": "Milbona",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Leche Entera Milbona",
+        "pt": "Leite Integral Milbona"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.79,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "milk_gadis_mb",
+      "productId": "milk",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Leche Entera Gadis",
+        "pt": "Leite Integral Gadis"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.89,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "milk_eroski_mb",
+      "productId": "milk",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Leche Entera Eroski",
+        "pt": "Leite Integral Eroski"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.92,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "milk_carrefour_mb",
+      "productId": "milk",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Leche Entera Carrefour",
+        "pt": "Leite Integral Carrefour"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.88,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "milk_alcampo_mb",
+      "productId": "milk",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Leche Entera Auchan",
+        "pt": "Leite Integral Auchan"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.82,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "chicken_mercadona_mb",
+      "productId": "chicken",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pollo Entero Hacendado",
+        "pt": "Frango Inteiro Hacendado"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 3.99,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "chicken_lidl_mb",
+      "productId": "chicken",
+      "storeId": "lidl",
+      "brandName": "Lidl",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pollo Entero Lidl",
+        "pt": "Frango Inteiro Lidl"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 3.49,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "chicken_gadis_mb",
+      "productId": "chicken",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pollo Entero Gadis",
+        "pt": "Frango Inteiro Gadis"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 3.79,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "chicken_eroski_mb",
+      "productId": "chicken",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pollo Entero Eroski",
+        "pt": "Frango Inteiro Eroski"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 3.89,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "chicken_carrefour_mb",
+      "productId": "chicken",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pollo Entero Carrefour",
+        "pt": "Frango Inteiro Carrefour"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 3.69,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "chicken_alcampo_mb",
+      "productId": "chicken",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pollo Entero Auchan",
+        "pt": "Frango Inteiro Auchan"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 3.59,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "bread_mercadona_mb",
+      "productId": "bread",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pan Blanco Hacendado",
+        "pt": "Pão Branco Hacendado"
+      },
+      "unit": "unit",
+      "unitSize": "450g",
+      "price": 0.65,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "bread_mercadona_bimbo",
+      "productId": "bread",
+      "storeId": "mercadona",
+      "brandName": "Bimbo",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Pan Blanco Bimbo",
+        "pt": "Pão Branco Bimbo"
+      },
+      "unit": "unit",
+      "unitSize": "450g",
+      "price": 1.35,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "bread_lidl_mb",
+      "productId": "bread",
+      "storeId": "lidl",
+      "brandName": "Lidl",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pan Blanco Lidl",
+        "pt": "Pão Branco Lidl"
+      },
+      "unit": "unit",
+      "unitSize": "500g",
+      "price": 0.59,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "bread_gadis_mb",
+      "productId": "bread",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pan Blanco Gadis",
+        "pt": "Pão Branco Gadis"
+      },
+      "unit": "unit",
+      "unitSize": "450g",
+      "price": 0.69,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "bread_eroski_mb",
+      "productId": "bread",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pan Blanco Eroski",
+        "pt": "Pão Branco Eroski"
+      },
+      "unit": "unit",
+      "unitSize": "450g",
+      "price": 0.72,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "bread_carrefour_mb",
+      "productId": "bread",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pan Blanco Carrefour",
+        "pt": "Pão Branco Carrefour"
+      },
+      "unit": "unit",
+      "unitSize": "450g",
+      "price": 0.68,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "bread_alcampo_mb",
+      "productId": "bread",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Pan Blanco Auchan",
+        "pt": "Pão Branco Auchan"
+      },
+      "unit": "unit",
+      "unitSize": "500g",
+      "price": 0.62,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "rice_mercadona_mb",
+      "productId": "rice",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Arroz Largo Hacendado",
+        "pt": "Arroz Longo Hacendado"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 1.25,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "rice_mercadona_sos",
+      "productId": "rice",
+      "storeId": "mercadona",
+      "brandName": "SOS",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Arroz Largo SOS",
+        "pt": "Arroz Longo SOS"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 2.15,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "rice_lidl_mb",
+      "productId": "rice",
+      "storeId": "lidl",
+      "brandName": "Lidl",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Arroz Largo Lidl",
+        "pt": "Arroz Longo Lidl"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 1.09,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "rice_gadis_mb",
+      "productId": "rice",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Arroz Largo Gadis",
+        "pt": "Arroz Longo Gadis"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 1.19,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "rice_eroski_mb",
+      "productId": "rice",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Arroz Largo Eroski",
+        "pt": "Arroz Longo Eroski"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 1.29,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "rice_carrefour_mb",
+      "productId": "rice",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Arroz Largo Carrefour",
+        "pt": "Arroz Longo Carrefour"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 1.22,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "rice_alcampo_mb",
+      "productId": "rice",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Arroz Largo Auchan",
+        "pt": "Arroz Longo Auchan"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 1.15,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "eggs_mercadona_mb",
+      "productId": "eggs",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Huevos L Hacendado",
+        "pt": "Ovos L Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "12 uds",
+      "price": 2.35,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "eggs_lidl_mb",
+      "productId": "eggs",
+      "storeId": "lidl",
+      "brandName": "Lidl",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Huevos L Lidl",
+        "pt": "Ovos L Lidl"
+      },
+      "unit": "pack",
+      "unitSize": "12 uds",
+      "price": 2.19,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "eggs_gadis_mb",
+      "productId": "eggs",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Huevos L Gadis",
+        "pt": "Ovos L Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "12 uds",
+      "price": 2.29,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "eggs_eroski_mb",
+      "productId": "eggs",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Huevos L Eroski",
+        "pt": "Ovos L Eroski"
+      },
+      "unit": "pack",
+      "unitSize": "12 uds",
+      "price": 2.42,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "eggs_carrefour_mb",
+      "productId": "eggs",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Huevos L Carrefour",
+        "pt": "Ovos L Carrefour"
+      },
+      "unit": "pack",
+      "unitSize": "12 uds",
+      "price": 2.38,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "eggs_alcampo_mb",
+      "productId": "eggs",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Huevos L Auchan",
+        "pt": "Ovos L Auchan"
+      },
+      "unit": "pack",
+      "unitSize": "12 uds",
+      "price": 2.25,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yogurt_mercadona_mb",
+      "productId": "yogurt",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yogur Natural Hacendado",
+        "pt": "Iogurte Natural Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "8x125g",
+      "price": 1.45,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yogurt_mercadona_danone",
+      "productId": "yogurt",
+      "storeId": "mercadona",
+      "brandName": "Danone",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Yogur Natural Danone",
+        "pt": "Iogurte Natural Danone"
+      },
+      "unit": "pack",
+      "unitSize": "8x125g",
+      "price": 2.65,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yogurt_lidl_mb",
+      "productId": "yogurt",
+      "storeId": "lidl",
+      "brandName": "Milbona",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yogur Natural Milbona",
+        "pt": "Iogurte Natural Milbona"
+      },
+      "unit": "pack",
+      "unitSize": "8x125g",
+      "price": 1.29,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yogurt_gadis_mb",
+      "productId": "yogurt",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yogur Natural Gadis",
+        "pt": "Iogurte Natural Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "8x125g",
+      "price": 1.39,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yogurt_eroski_mb",
+      "productId": "yogurt",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yogur Natural Eroski",
+        "pt": "Iogurte Natural Eroski"
+      },
+      "unit": "pack",
+      "unitSize": "8x125g",
+      "price": 1.49,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yogurt_carrefour_mb",
+      "productId": "yogurt",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yogur Natural Carrefour",
+        "pt": "Iogurte Natural Carrefour"
+      },
+      "unit": "pack",
+      "unitSize": "8x125g",
+      "price": 1.42,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yogurt_alcampo_mb",
+      "productId": "yogurt",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yogur Natural Auchan",
+        "pt": "Iogurte Natural Auchan"
+      },
+      "unit": "pack",
+      "unitSize": "8x125g",
+      "price": 1.35,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cheese_mercadona_mb",
+      "productId": "cheese",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Queso Tierno Hacendado",
+        "pt": "Queijo Fresco Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 1.85,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cheese_lidl_mb",
+      "productId": "cheese",
+      "storeId": "lidl",
+      "brandName": "Milbona",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Queso Tierno Milbona",
+        "pt": "Queijo Fresco Milbona"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 1.69,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cheese_gadis_mb",
+      "productId": "cheese",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Queso Tierno Gadis",
+        "pt": "Queijo Fresco Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 1.79,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cheese_eroski_mb",
+      "productId": "cheese",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Queso Tierno Eroski",
+        "pt": "Queijo Fresco Eroski"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 1.92,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cheese_carrefour_mb",
+      "productId": "cheese",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Queso Tierno Carrefour",
+        "pt": "Queijo Fresco Carrefour"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 1.88,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cheese_alcampo_mb",
+      "productId": "cheese",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Queso Tierno Auchan",
+        "pt": "Queijo Fresco Auchan"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 1.75,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "pasta_mercadona_mb",
+      "productId": "pasta",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Espagueti Hacendado",
+        "pt": "Espaguete Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "500g",
+      "price": 0.75,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "pasta_mercadona_gallo",
+      "productId": "pasta",
+      "storeId": "mercadona",
+      "brandName": "Gallo",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Espagueti Gallo",
+        "pt": "Espaguete Gallo"
+      },
+      "unit": "pack",
+      "unitSize": "500g",
+      "price": 1.45,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "pasta_lidl_mb",
+      "productId": "pasta",
+      "storeId": "lidl",
+      "brandName": "Combino",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Espagueti Combino",
+        "pt": "Espaguete Combino"
+      },
+      "unit": "pack",
+      "unitSize": "500g",
+      "price": 0.69,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "pasta_gadis_mb",
+      "productId": "pasta",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Espagueti Gadis",
+        "pt": "Espaguete Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "500g",
+      "price": 0.72,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "pasta_eroski_mb",
+      "productId": "pasta",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Espagueti Eroski",
+        "pt": "Espaguete Eroski"
+      },
+      "unit": "pack",
+      "unitSize": "500g",
+      "price": 0.79,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "pasta_carrefour_mb",
+      "productId": "pasta",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Espagueti Carrefour",
+        "pt": "Espaguete Carrefour"
+      },
+      "unit": "pack",
+      "unitSize": "500g",
+      "price": 0.76,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "pasta_alcampo_mb",
+      "productId": "pasta",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Espagueti Auchan",
+        "pt": "Espaguete Auchan"
+      },
+      "unit": "pack",
+      "unitSize": "500g",
+      "price": 0.71,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "flour_mercadona_mb",
+      "productId": "flour",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Harina de Trigo Hacendado",
+        "pt": "Farinha de Trigo Hacendado"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 0.89,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "flour_lidl_mb",
+      "productId": "flour",
+      "storeId": "lidl",
+      "brandName": "Lidl",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Harina de Trigo Lidl",
+        "pt": "Farinha de Trigo Lidl"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 0.79,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "flour_gadis_mb",
+      "productId": "flour",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Harina de Trigo Gadis",
+        "pt": "Farinha de Trigo Gadis"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 0.85,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "flour_eroski_mb",
+      "productId": "flour",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Harina de Trigo Eroski",
+        "pt": "Farinha de Trigo Eroski"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 0.92,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "flour_carrefour_mb",
+      "productId": "flour",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Harina de Trigo Carrefour",
+        "pt": "Farinha de Trigo Carrefour"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 0.88,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "flour_alcampo_mb",
+      "productId": "flour",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Harina de Trigo Auchan",
+        "pt": "Farinha de Trigo Auchan"
+      },
+      "unit": "kg",
+      "unitSize": "1kg",
+      "price": 0.82,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yuca_mercadona_mb",
+      "productId": "yuca",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yuca Hacendado",
+        "pt": "Mandioca Hacendado"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 1.99,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yuca_lidl_mb",
+      "productId": "yuca",
+      "storeId": "lidl",
+      "brandName": "Lidl",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yuca Lidl",
+        "pt": "Mandioca Lidl"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 1.79,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yuca_gadis_mb",
+      "productId": "yuca",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yuca Gadis",
+        "pt": "Mandioca Gadis"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 1.89,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "yuca_eroski_mb",
+      "productId": "yuca",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Yuca Eroski",
+        "pt": "Mandioca Eroski"
+      },
+      "unit": "kg",
+      "unitSize": "por kg",
+      "price": 1.95,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "juice_mercadona_mb",
+      "productId": "juice",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Zumo Naranja Hacendado",
+        "pt": "Suco Laranja Hacendado"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 1.15,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "juice_mercadona_tropicana",
+      "productId": "juice",
+      "storeId": "mercadona",
+      "brandName": "Tropicana",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Zumo Naranja Tropicana",
+        "pt": "Suco Laranja Tropicana"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 2.35,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "juice_lidl_mb",
+      "productId": "juice",
+      "storeId": "lidl",
+      "brandName": "Solevita",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Zumo Naranja Solevita",
+        "pt": "Suco Laranja Solevita"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 0.99,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "juice_gadis_mb",
+      "productId": "juice",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Zumo Naranja Gadis",
+        "pt": "Suco Laranja Gadis"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 1.09,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "juice_eroski_mb",
+      "productId": "juice",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Zumo Naranja Eroski",
+        "pt": "Suco Laranja Eroski"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 1.19,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "juice_carrefour_mb",
+      "productId": "juice",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Zumo Naranja Carrefour",
+        "pt": "Suco Laranja Carrefour"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 1.12,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "juice_alcampo_mb",
+      "productId": "juice",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Zumo Naranja Auchan",
+        "pt": "Suco Laranja Auchan"
+      },
+      "unit": "l",
+      "unitSize": "1L",
+      "price": 1.05,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "water_mercadona_mb",
+      "productId": "water",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Agua Mineral Hacendado",
+        "pt": "Água Mineral Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "6x1.5L",
+      "price": 1.45,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "water_lidl_mb",
+      "productId": "water",
+      "storeId": "lidl",
+      "brandName": "Saskia",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Agua Mineral Saskia",
+        "pt": "Água Mineral Saskia"
+      },
+      "unit": "pack",
+      "unitSize": "6x1.5L",
+      "price": 1.29,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "water_gadis_mb",
+      "productId": "water",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Agua Mineral Gadis",
+        "pt": "Água Mineral Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "6x1.5L",
+      "price": 1.35,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "water_eroski_mb",
+      "productId": "water",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Agua Mineral Eroski",
+        "pt": "Água Mineral Eroski"
+      },
+      "unit": "pack",
+      "unitSize": "6x1.5L",
+      "price": 1.49,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "water_carrefour_mb",
+      "productId": "water",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Agua Mineral Carrefour",
+        "pt": "Água Mineral Carrefour"
+      },
+      "unit": "pack",
+      "unitSize": "6x1.5L",
+      "price": 1.42,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "water_alcampo_mb",
+      "productId": "water",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Agua Mineral Auchan",
+        "pt": "Água Mineral Auchan"
+      },
+      "unit": "pack",
+      "unitSize": "6x1.5L",
+      "price": 1.32,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "coffee_mercadona_mb",
+      "productId": "coffee",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Café Natural Hacendado",
+        "pt": "Café Natural Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 2.85,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "coffee_mercadona_bonka",
+      "productId": "coffee",
+      "storeId": "mercadona",
+      "brandName": "Bonka",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Café Natural Bonka",
+        "pt": "Café Natural Bonka"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 4.15,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "coffee_lidl_mb",
+      "productId": "coffee",
+      "storeId": "lidl",
+      "brandName": "Bellarom",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Café Natural Bellarom",
+        "pt": "Café Natural Bellarom"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 2.49,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "coffee_gadis_mb",
+      "productId": "coffee",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Café Natural Gadis",
+        "pt": "Café Natural Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 2.75,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "coffee_eroski_mb",
+      "productId": "coffee",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Café Natural Eroski",
+        "pt": "Café Natural Eroski"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 2.95,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "coffee_carrefour_mb",
+      "productId": "coffee",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Café Natural Carrefour",
+        "pt": "Café Natural Carrefour"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 2.82,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "coffee_alcampo_mb",
+      "productId": "coffee",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Café Natural Auchan",
+        "pt": "Café Natural Auchan"
+      },
+      "unit": "pack",
+      "unitSize": "250g",
+      "price": 2.65,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cookies_mercadona_mb",
+      "productId": "cookies",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Galletas María Hacendado",
+        "pt": "Biscoitos María Hacendado"
+      },
+      "unit": "pack",
+      "unitSize": "800g",
+      "price": 1.25,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cookies_mercadona_fontaneda",
+      "productId": "cookies",
+      "storeId": "mercadona",
+      "brandName": "Fontaneda",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Galletas María Fontaneda",
+        "pt": "Biscoitos María Fontaneda"
+      },
+      "unit": "pack",
+      "unitSize": "800g",
+      "price": 2.45,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cookies_lidl_mb",
+      "productId": "cookies",
+      "storeId": "lidl",
+      "brandName": "Sondey",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Galletas María Sondey",
+        "pt": "Biscoitos María Sondey"
+      },
+      "unit": "pack",
+      "unitSize": "800g",
+      "price": 1.09,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cookies_gadis_mb",
+      "productId": "cookies",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Galletas María Gadis",
+        "pt": "Biscoitos María Gadis"
+      },
+      "unit": "pack",
+      "unitSize": "800g",
+      "price": 1.19,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cookies_eroski_mb",
+      "productId": "cookies",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Galletas María Eroski",
+        "pt": "Biscoitos María Eroski"
+      },
+      "unit": "pack",
+      "unitSize": "800g",
+      "price": 1.29,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cookies_carrefour_mb",
+      "productId": "cookies",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Galletas María Carrefour",
+        "pt": "Biscoitos María Carrefour"
+      },
+      "unit": "pack",
+      "unitSize": "800g",
+      "price": 1.22,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "cookies_alcampo_mb",
+      "productId": "cookies",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Galletas María Auchan",
+        "pt": "Biscoitos María Auchan"
+      },
+      "unit": "pack",
+      "unitSize": "800g",
+      "price": 1.15,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "baby_food_mercadona_mb",
+      "productId": "baby_food",
+      "storeId": "mercadona",
+      "brandName": "Hacendado",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Potito Frutas Hacendado",
+        "pt": "Papinha Frutas Hacendado"
+      },
+      "unit": "unit",
+      "unitSize": "200g",
+      "price": 0.85,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "baby_food_mercadona_hero",
+      "productId": "baby_food",
+      "storeId": "mercadona",
+      "brandName": "Hero Baby",
+      "isStoreBrand": false,
+      "displayName": {
+        "es": "Potito Frutas Hero Baby",
+        "pt": "Papinha Frutas Hero Baby"
+      },
+      "unit": "unit",
+      "unitSize": "200g",
+      "price": 1.45,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "baby_food_lidl_mb",
+      "productId": "baby_food",
+      "storeId": "lidl",
+      "brandName": "Lupilu",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Potito Frutas Lupilu",
+        "pt": "Papinha Frutas Lupilu"
+      },
+      "unit": "unit",
+      "unitSize": "190g",
+      "price": 0.69,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "baby_food_gadis_mb",
+      "productId": "baby_food",
+      "storeId": "gadis",
+      "brandName": "Gadis",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Potito Frutas Gadis",
+        "pt": "Papinha Frutas Gadis"
+      },
+      "unit": "unit",
+      "unitSize": "200g",
+      "price": 0.79,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "baby_food_eroski_mb",
+      "productId": "baby_food",
+      "storeId": "eroski",
+      "brandName": "Eroski",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Potito Frutas Eroski",
+        "pt": "Papinha Frutas Eroski"
+      },
+      "unit": "unit",
+      "unitSize": "200g",
+      "price": 0.89,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "baby_food_carrefour_mb",
+      "productId": "baby_food",
+      "storeId": "carrefour",
+      "brandName": "Carrefour",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Potito Frutas Carrefour",
+        "pt": "Papinha Frutas Carrefour"
+      },
+      "unit": "unit",
+      "unitSize": "200g",
+      "price": 0.82,
+      "lastUpdated": "2024-12-25"
+    },
+    {
+      "variantId": "baby_food_alcampo_mb",
+      "productId": "baby_food",
+      "storeId": "alcampo",
+      "brandName": "Auchan",
+      "isStoreBrand": true,
+      "displayName": {
+        "es": "Potito Frutas Auchan",
+        "pt": "Papinha Frutas Auchan"
+      },
+      "unit": "unit",
+      "unitSize": "200g",
+      "price": 0.75,
+      "lastUpdated": "2024-12-25"
+    }
+  ]
+}

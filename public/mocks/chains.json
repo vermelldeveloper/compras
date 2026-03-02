@@ -1,0 +1,45 @@
+[
+  {
+    "id": "mercadona",
+    "name": "Mercadona",
+    "logoUrl": "/logos/mercadona.svg",
+    "color": "#4CAF50"
+  },
+  {
+    "id": "lidl",
+    "name": "Lidl",
+    "logoUrl": "/logos/lidl.svg",
+    "color": "#0050AA"
+  },
+  {
+    "id": "gadis",
+    "name": "Gadis",
+    "logoUrl": "/logos/gadis.svg",
+    "color": "#E31837"
+  },
+  {
+    "id": "eroski",
+    "name": "Eroski",
+    "logoUrl": "/logos/eroski.svg",
+    "color": "#00A651"
+  },
+  {
+    "id": "carrefour",
+    "name": "Carrefour",
+    "logoUrl": "/logos/carrefour.svg",
+    "color": "#0057A0"
+  },
+  {
+    "id": "alcampo",
+    "name": "Alcampo",
+    "logoUrl": "/logos/alcampo.svg",
+    "color": "#E30613"
+  },
+  {
+    "id": "dia",
+    "name": "DIA",
+    "logoUrl": "/logos/dia.svg",
+    "color": "#D71920"
+  }
+]
+

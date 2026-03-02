@@ -1,0 +1,45 @@
+[
+  {
+    "id": "mercadona",
+    "name": "Mercadona",
+    "logoUrl": "/logos/mercadona.svg",
+    "locationHint": "Presente en toda España",
+    "score": 4.2
+  },
+  {
+    "id": "lidl",
+    "name": "Lidl",
+    "logoUrl": "/logos/lidl.svg",
+    "locationHint": "Amplia red en España",
+    "score": 4.0
+  },
+  {
+    "id": "gadis",
+    "name": "Gadis",
+    "logoUrl": "/logos/gadis.svg",
+    "locationHint": "Principal en Galicia",
+    "score": 4.1
+  },
+  {
+    "id": "eroski",
+    "name": "Eroski",
+    "logoUrl": "/logos/eroski.svg",
+    "locationHint": "Norte de España",
+    "score": 3.9
+  },
+  {
+    "id": "carrefour",
+    "name": "Carrefour",
+    "logoUrl": "/logos/carrefour.svg",
+    "locationHint": "Nacional",
+    "score": 3.8
+  },
+  {
+    "id": "alcampo",
+    "name": "Alcampo",
+    "logoUrl": "/logos/alcampo.svg",
+    "locationHint": "Grandes superficies",
+    "score": 3.7
+  }
+]
+
